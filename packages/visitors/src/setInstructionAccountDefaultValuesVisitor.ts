@@ -55,6 +55,51 @@ export const getCommonInstructionAccountDefaultRules = (): InstructionAccountDef
         ignoreIfOptional: true,
     },
     {
+        account: /^(voteProgram|solanaVoteProgram)$/,
+        defaultValue: publicKeyValueNode('Vote111111111111111111111111111111111111111', 'vote'),
+        ignoreIfOptional: true,
+    },
+    {
+        account: /^(stakeProgram|solanaStakeProgram)$/,
+        defaultValue: publicKeyValueNode('Stake11111111111111111111111111111111111111', 'stake'),
+        ignoreIfOptional: true,
+    },
+    {
+        account: /^(configProgram|solanaConfigProgram)$/,
+        defaultValue: publicKeyValueNode('Config1111111111111111111111111111111111111', 'config'),
+        ignoreIfOptional: true,
+    },
+    {
+        account: /^(computeBudgetProgram|solanaComputeBudgetProgram)$/,
+        defaultValue: publicKeyValueNode('ComputeBudget111111111111111111111111111111', 'computeBudget'),
+        ignoreIfOptional: true,
+    },
+    {
+        account: /^(addressLookupTableProgram|solanaAddressLookupTableProgram)$/,
+        defaultValue: publicKeyValueNode('AddressLookupTab1e1111111111111111111111111', 'addressLookupTable'),
+        ignoreIfOptional: true,
+    },
+    {
+        account: /^(zkElGamalProofProgram|solanaZkElGamalProofProgram)$/,
+        defaultValue: publicKeyValueNode('ZkE1Gama1Proof11111111111111111111111111111', 'zkElGamalProof'),
+        ignoreIfOptional: true,
+    },
+    {
+        account: /^(ed25519Program|ed25519SigVerifyProgram)$/,
+        defaultValue: publicKeyValueNode('Ed25519SigVerify111111111111111111111111111', 'ed25519'),
+        ignoreIfOptional: true,
+    },
+    {
+        account: /^(secp256k1Program|keccakSecp256k1Program)$/,
+        defaultValue: publicKeyValueNode('KeccakSecp256k11111111111111111111111111111', 'secp256k1'),
+        ignoreIfOptional: true,
+    },
+    {
+        account: /^(secp256r1Program|secp256r1SigVerifyProgram)$/,
+        defaultValue: publicKeyValueNode('Secp256r1SigVerify1111111111111111111111111', 'secp256r1'),
+        ignoreIfOptional: true,
+    },
+    {
         account: /^(tokenProgram|splTokenProgram)$/,
         defaultValue: publicKeyValueNode('TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA', 'splToken'),
         ignoreIfOptional: true,
