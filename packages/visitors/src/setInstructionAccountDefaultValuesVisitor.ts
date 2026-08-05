@@ -86,47 +86,47 @@ export const getCommonInstructionAccountDefaultRules = (): InstructionAccountDef
     },
     {
         account: /^(clockSysvar|sysvarClock)$/,
-        defaultValue: publicKeyValueNode('SysvarC1ock11111111111111111111111111111111'),
+        defaultValue: publicKeyValueNode('SysvarC1ock11111111111111111111111111111111', 'sysvarClock'),
         ignoreIfOptional: true,
     },
     {
         account: /^(epochScheduleSysvar|sysvarEpochSchedule)$/,
-        defaultValue: publicKeyValueNode('SysvarEpochSchedu1e111111111111111111111111'),
+        defaultValue: publicKeyValueNode('SysvarEpochSchedu1e111111111111111111111111', 'sysvarEpochSchedule'),
         ignoreIfOptional: true,
     },
     {
         account: /^(instructions?Sysvar|sysvarInstructions?)(Account)?$/,
-        defaultValue: publicKeyValueNode('Sysvar1nstructions1111111111111111111111111'),
+        defaultValue: publicKeyValueNode('Sysvar1nstructions1111111111111111111111111', 'sysvarInstructions'),
         ignoreIfOptional: true,
     },
     {
         account: /^(recentBlockhashesSysvar|sysvarRecentBlockhashes)$/,
-        defaultValue: publicKeyValueNode('SysvarRecentB1ockHashes11111111111111111111'),
+        defaultValue: publicKeyValueNode('SysvarRecentB1ockHashes11111111111111111111', 'sysvarRecentBlockhashes'),
         ignoreIfOptional: true,
     },
     {
         account: /^(rent|rentSysvar|sysvarRent)$/,
-        defaultValue: publicKeyValueNode('SysvarRent111111111111111111111111111111111'),
+        defaultValue: publicKeyValueNode('SysvarRent111111111111111111111111111111111', 'sysvarRent'),
         ignoreIfOptional: true,
     },
     {
         account: /^(rewardsSysvar|sysvarRewards)$/,
-        defaultValue: publicKeyValueNode('SysvarRewards111111111111111111111111111111'),
+        defaultValue: publicKeyValueNode('SysvarRewards111111111111111111111111111111', 'sysvarRewards'),
         ignoreIfOptional: true,
     },
     {
         account: /^(slotHashesSysvar|sysvarSlotHashes)$/,
-        defaultValue: publicKeyValueNode('SysvarS1otHashes111111111111111111111111111'),
+        defaultValue: publicKeyValueNode('SysvarS1otHashes111111111111111111111111111', 'sysvarSlotHashes'),
         ignoreIfOptional: true,
     },
     {
         account: /^(slotHistorySysvar|sysvarSlotHistory)$/,
-        defaultValue: publicKeyValueNode('SysvarS1otHistory11111111111111111111111111'),
+        defaultValue: publicKeyValueNode('SysvarS1otHistory11111111111111111111111111', 'sysvarSlotHistory'),
         ignoreIfOptional: true,
     },
     {
         account: /^(stakeHistorySysvar|sysvarStakeHistory)$/,
-        defaultValue: publicKeyValueNode('SysvarStakeHistory1111111111111111111111111'),
+        defaultValue: publicKeyValueNode('SysvarStakeHistory1111111111111111111111111', 'sysvarStakeHistory'),
         ignoreIfOptional: true,
     },
     {
